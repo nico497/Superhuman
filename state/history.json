@@ -335,6 +335,54 @@
      "pages": 1256
     }
    }
+  },
+  {
+   "week": "2026-W51",
+   "date": "2026-12-15T01:51:30+00:00",
+   "sites": {
+    "Superhuman": {
+     "new": 1,
+     "updated": 0,
+     "removed": 0,
+     "pages": 167
+    },
+    "Shortwave": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 89
+    },
+    "Spark Mail": {
+     "new": 0,
+     "updated": 4,
+     "removed": 0,
+     "pages": 667
+    },
+    "Hey": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 85
+    },
+    "Front": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 641
+    },
+    "Missive": {
+     "new": 1,
+     "updated": 11,
+     "removed": 0,
+     "pages": 287
+    },
+    "Mailbird": {
+     "new": 14,
+     "updated": 8,
+     "removed": 0,
+     "pages": 1266
+    }
+   }
   }
  ]
 }
